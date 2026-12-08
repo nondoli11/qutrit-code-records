@@ -1,0 +1,84 @@
+n,k,d_new,codetables_lb,codetables_ub,gain,optimal_closed,status_2026,checked_2026_refs,source_code,derivation
+19,9,5,4,5,1,true,set_A_not_in_checked_2026,none,"[[19,9,5]]_3",direct
+20,10,5,4,5,1,true,set_B_in_checked_2026,"Hashimoto ramuza0113-sketch/qecc-codetables-2026 (Zenodo 10.5281/zenodo.24513985) v1.0.0 (2026-11-24): [[20,10,5]]_3","[[20,10,5]]_3",direct
+23,3,8,7,9,1,false,set_A_not_in_checked_2026,none,"[[24,2,9]]_3",puncture(1)
+24,2,9,8,10,1,false,set_A_not_in_checked_2026,none,"[[24,2,9]]_3",direct
+25,2,9,8,11,1,false,set_A_not_in_checked_2026,none,"[[24,2,9]]_3",extend(1)
+25,3,9,8,10,1,false,set_A_not_in_checked_2026,none,"[[25,3,9]]_3",direct
+26,3,9,8,11,1,false,set_A_not_in_checked_2026,none,"[[25,3,9]]_3",extend(1)
+28,8,8,7,10,1,false,set_B_in_checked_2026,"omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[28,8,8]]_3","[[28,8,8]]_3",direct
+29,8,8,7,10,1,false,set_B_in_checked_2026,"omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[29,8,8]]_3","[[28,8,8]]_3",extend(1)
+30,3,10,9,13,1,false,set_B_in_checked_2026,"arXiv:2412.13613v3(O5:[[30,3,10]]_3); Abdukhalikov-Dzhumadil'daev-Ling2026([[30,3,10]]_3); Zhang-Li-Xing IJTP 65:84 (2026) Table 2: [[30,3,10]]_3","[[30,4,10]]_3",subcode(1)
+30,4,10,9,12,1,false,set_A_not_in_checked_2026,none,"[[30,4,10]]_3",direct
+31,4,10,9,12,1,false,set_A_not_in_checked_2026,none,"[[30,4,10]]_3",extend(1)
+31,7,9,8,11,1,false,set_A_not_in_checked_2026,none,"[[31,7,9]]_3",direct
+31,9,8,7,11,1,false,set_B_in_checked_2026,"omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[31,9,8]]_3","[[31,9,8]]_3",direct
+32,2,11,10,14,1,false,set_A_not_in_checked_2026,none,"[[32,2,11]]_3",direct
+32,7,9,8,12,1,false,set_A_not_in_checked_2026,none,"[[31,7,9]]_3",extend(1)
+35,17,7,6,9,1,false,set_B_in_checked_2026,"omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[35,17,7]]_3","[[35,17,7]]_3",direct
+36,4,11,10,15,1,false,set_A_not_in_checked_2026,none,"[[36,4,11]]_3",direct
+36,13,8,7,11,1,false,set_B_in_checked_2026,"arXiv:2412.13613v3(O6:[[35,13,8]]_3,extend(1)); Zhang-Li-Xing IJTP 65:84 (2026) Table 2: [[36,13,8]]_3; omar7550/stabilizer-codetables-records q3/ (2026-12-07): Extend([[35,13,8]]_3)","[[36,14,8]]_3",subcode(1)
+36,14,8,7,11,1,false,set_B_in_checked_2026,"omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[36,14,8]]_3","[[36,14,8]]_3",direct
+37,4,11,10,15,1,false,set_A_not_in_checked_2026,none,"[[36,4,11]]_3",extend(1)
+37,14,8,7,11,1,false,set_B_in_checked_2026,"omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[37,14,8]]_3","[[36,14,8]]_3",extend(1)
+37,15,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[37,15,8]]_3",direct
+38,15,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[37,15,8]]_3",extend(1)
+40,14,9,8,12,1,false,set_B_in_checked_2026,"Hashimoto ramuza0113-sketch/qecc-codetables-2026 (Zenodo 10.5281/zenodo.24513985) v1.2.0 (2026-11-28): [[40,14,9]]_3","[[40,14,9]]_3",direct
+41,11,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[41,11,10]]_3",direct
+42,22,7,6,9,1,false,set_B_in_checked_2026,"Hashimoto ramuza0113-sketch/qecc-codetables-2026 (Zenodo 10.5281/zenodo.24513985) v1.2.0 (2026-11-28): [[42,22,7]]_3; omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[42,22,7]]_3","[[42,22,7]]_3",direct
+43,22,7,6,10,1,false,set_B_in_checked_2026,"Hashimoto ramuza0113-sketch/qecc-codetables-2026 (Zenodo 10.5281/zenodo.24513985) v1.2.0: Extend([[42,22,7]]_3); omar7550/stabilizer-codetables-records q3/ (2026-12-07): [[43,22,7]]_3","[[42,22,7]]_3",extend(1)
+43,23,7,6,9,1,false,set_A_not_in_checked_2026,none,"[[43,23,7]]_3",direct
+45,15,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[45,15,10]]_3",direct
+45,18,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[45,19,9]]_3",subcode(1)
+45,19,9,8,12,1,false,set_A_not_in_checked_2026,none,"[[45,19,9]]_3",direct
+46,15,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[45,15,10]]_3",extend(1)
+46,16,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[46,16,10]]_3",direct
+46,18,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[46,18,9]]_3",direct
+46,19,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[45,19,9]]_3",extend(1)
+47,16,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[46,16,10]]_3",extend(1)
+47,18,9,8,14,1,false,set_A_not_in_checked_2026,none,"[[46,18,9]]_3",extend(1)
+47,19,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[48,18,10]]_3",puncture(1)
+48,17,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[48,18,10]]_3",subcode(1)
+48,18,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[48,18,10]]_3",direct
+48,20,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[48,20,9]]_3",direct
+48,27,7,6,10,1,false,set_A_not_in_checked_2026,none,"[[48,28,7]]_3",subcode(1)
+48,28,7,6,9,1,false,set_A_not_in_checked_2026,none,"[[48,28,7]]_3",direct
+49,18,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[48,18,10]]_3",extend(1)
+49,19,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[49,19,10]]_3",direct
+49,20,9,8,14,1,false,set_A_not_in_checked_2026,none,"[[48,20,9]]_3",extend(1)
+49,21,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[49,21,9]]_3",direct
+49,25,8,7,11,1,false,set_B_in_checked_2026,"Hashimoto ramuza0113-sketch/qecc-codetables-2026 (Zenodo 10.5281/zenodo.24513985) v1.2.0 (2026-11-28): [[49,25,8]]_3","[[49,25,8]]_3",direct
+49,28,7,6,10,1,false,set_A_not_in_checked_2026,none,"[[48,28,7]]_3",extend(1)
+49,29,7,6,9,1,false,set_A_not_in_checked_2026,none,"[[49,29,7]]_3",direct
+50,19,10,9,14,1,false,set_A_not_in_checked_2026,none,"[[49,19,10]]_3",extend(1)
+50,21,9,8,14,1,false,set_A_not_in_checked_2026,none,"[[49,21,9]]_3",extend(1)
+50,22,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[50,22,9]]_3",direct
+50,25,8,7,12,1,false,set_B_in_checked_2026,"Hashimoto ramuza0113-sketch/qecc-codetables-2026 (Zenodo 10.5281/zenodo.24513985) v1.2.0: Extend([[49,25,8]]_3)","[[49,25,8]]_3",extend(1)
+50,26,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[50,26,8]]_3",direct
+50,29,7,6,10,1,false,set_A_not_in_checked_2026,none,"[[49,29,7]]_3",extend(1)
+51,22,9,8,14,1,false,set_A_not_in_checked_2026,none,"[[50,22,9]]_3",extend(1)
+51,26,8,7,12,1,false,set_A_not_in_checked_2026,none,"[[50,26,8]]_3",extend(1)
+52,27,8,7,12,1,false,set_B_in_checked_2026,"arXiv:2412.13613v3(N18:[[52,27,8]]_3)","[[52,28,8]]_3",subcode(1)
+52,28,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[52,28,8]]_3",direct
+53,28,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[52,28,8]]_3",extend(1)
+56,27,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[56,28,9]]_3",subcode(1)
+56,28,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[56,28,9]]_3",direct
+56,31,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[56,32,8]]_3",subcode(1)
+56,32,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[56,32,8]]_3",direct
+57,28,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[56,28,9]]_3",extend(1)
+57,29,9,8,13,1,false,set_A_not_in_checked_2026,none,"[[57,29,9]]_3",direct
+57,32,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[56,32,8]]_3",extend(1)
+75,49,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[75,49,8]]_3",direct
+75,57,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[75,57,6]]_3",direct
+76,49,8,7,12,1,false,set_A_not_in_checked_2026,none,"[[75,49,8]]_3",extend(1)
+76,57,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[75,57,6]]_3",extend(1)
+76,58,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[76,58,6]]_3",direct
+77,58,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[76,58,6]]_3",extend(1)
+78,51,8,7,12,1,false,set_A_not_in_checked_2026,none,"[[78,52,8]]_3",subcode(1)
+78,52,8,7,11,1,false,set_A_not_in_checked_2026,none,"[[78,52,8]]_3",direct
+78,59,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[78,60,6]]_3",subcode(1)
+78,60,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[78,60,6]]_3",direct
+79,52,8,7,12,1,false,set_A_not_in_checked_2026,none,"[[78,52,8]]_3",extend(1)
+79,60,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[78,60,6]]_3",extend(1)
+84,66,6,5,7,1,false,set_A_not_in_checked_2026,none,"[[84,66,6]]_3",direct
+85,66,6,5,8,1,false,set_A_not_in_checked_2026,none,"[[84,66,6]]_3",extend(1)
